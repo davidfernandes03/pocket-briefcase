@@ -262,28 +262,24 @@ function CaseDetails() {
                 <br />
 
                 <div className="card">
-
                     <h2>Case Events</h2>
-
                     <p style={{ marginBottom: "20px" }}>
                         Review the history of the case or manage upcoming
                         court events.
                     </p>
 
-                    <button
-                        onClick={() => navigate(`/cases/${id}/timeline`)}
-                    >
-                        View Case Timeline
-                    </button>
-
-                    {" "}
-
-                    <button
-                        onClick={() => navigate(`/cases/${id}/court-timeline`)}
-                    >
-                        View Court Timeline
-                    </button>
-
+                    <div style={{ display: "flex", gap: "12px" }}>
+                        <button
+                            onClick={() => navigate(`/cases/${id}/timeline`)}
+                        >
+                            View Case Timeline
+                        </button>
+                        <button 
+                            onClick={() => navigate(`/cases/${id}/court-timeline`)}
+                        >
+                            View Court Timeline
+                        </button>
+                    </div>
                 </div>
                 <br />
 

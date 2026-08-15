@@ -106,10 +106,10 @@ function PersonDetails() {
                                     navigate(`/people/edit/${id}${caseId ? `?caseId=${caseId}` : ""}`)
                                 }
                             >
-                                Edit Person
+                                Edit
                             </button>
                             <button className="delete-button" onClick={handleDelete} disabled={deleting}>
-                                {deleting ? "Deleting..." : "Delete Person"}
+                                {deleting ? "Deleting..." : "Delete"}
                             </button>
                         </div>
                     </div>

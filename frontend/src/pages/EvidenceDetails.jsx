@@ -98,10 +98,10 @@ function EvidenceDetails() {
                                 className="edit-button"
                                 onClick={() => navigate(`/evidence/edit/${id}`)}
                             >
-                                Edit Evidence
+                                Edit
                             </button>
                             <button className="delete-button" onClick={handleDelete} disabled={deleting}>
-                                {deleting ? "Deleting..." : "Delete Evidence"}
+                                {deleting ? "Deleting..." : "Delete"}
                             </button>
                         </div>
                     </div>

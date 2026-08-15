@@ -92,7 +92,7 @@ function Cases() {
                     />
                 </div>
 
-                <table border="1" cellPadding="10">
+                <table cellPadding="10">
                     <thead>
                         <tr>
                             <th>Case Number</th>
